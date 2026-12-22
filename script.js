@@ -97,7 +97,7 @@ const memories = [
    
    {
         type: "video",
-        src: "assets/video/video3.mp4",
+        src: "assets/videos/video3.mp4",
         title: "One of our best memories",
         caption: "Hahaha"
     },
@@ -160,7 +160,7 @@ const memories = [
 
    {
         type: "video",
-        src: "assets/video/Video4.mp4",
+        src: "assets/videos/Video4.mp4",
         title: "One of our best memories",
         caption: "LMAO...xD"
     },
@@ -202,7 +202,7 @@ const memories = [
 
    {
         type: "video",
-        src: "assets/video/Video2.mp4",
+        src: "assets/videos/Video2.mp4",
         title: "One of our best memories",
         caption: ""
     },
@@ -286,7 +286,7 @@ const memories = [
    
    {
         type: "video",
-        src: "assets/video/Video5.mp4",
+        src: "assets/videos/Video5.mp4",
         title: "One of our best memories",
         caption: "Lol"
     },
@@ -307,7 +307,7 @@ const memories = [
    
    {
         type: "video",
-        src: "assets/video/Video6.mp4",
+        src: "assets/videos/Video6.mp4",
         title: "One of our best memories",
         caption: "Cool😎"
     }
