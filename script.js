@@ -310,7 +310,14 @@ const memories = [
         src: "assets/videos/Video6.mp4",
         title: "One of our best memories",
         caption: "Cool😎"
-    }
+    },
+
+   {
+        type: "image",
+        src: "assets/photos/Snapchat-992489871.jpg",
+        title: "One of our best memories",
+        caption: "..."
+   }
 ];
 
 
